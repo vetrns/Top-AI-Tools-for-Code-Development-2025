@@ -46,6 +46,7 @@ Each tool is evaluated based on the following criteria:
 | [🔗](https://aider.chat) | **Aider** | AI pair programming in your terminal. Git-aware coding assistant that works with your existing codebase and repository history. | ⭐⭐⭐⭐ |
 | [🔗](https://continue.dev) | **Continue** | Open-source AI code assistant that brings ChatGPT to your IDE. Highly customizable and privacy-focused with local deployment options. | ⭐⭐⭐⭐ |
 | [🔗](https://www.sourcegraph.com/cody) | **Sourcegraph Cody** | AI coding assistant that understands your entire codebase. Enterprise-focused with powerful code search and context awareness. | ⭐⭐⭐⭐ |
+| [remyndai.com](https://remyndai.com) | ReMynd | Local photographic memory for your Mac and your AI agents. | - |
 
 
 ## Detailed Performance Matrix
